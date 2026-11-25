@@ -1,11 +1,17 @@
-import { Poppins, Inter } from "next/font/google";
+import localFont from "next/font/local";
 
-export const poppins = Poppins({
-    weight: ["300", "400", "500", "600", "700", "800", "900"],
-    subsets: ["latin"]
+export const cabinetGrotesk = localFont({
+  src: "./fonts/CabinetGrotesk-Variable.woff2",
+  variable: "--font-heading",
+  weight: "100 900",
+  style: "normal",
+  display: "swap",
 });
 
-export const hankenGrotesk = Inter({
-    weight: ["300", "400", "500", "600", "700", "800", "900"],
-    subsets: ['latin']
-})
+export const satoshi = localFont({
+  src: "./fonts/Satoshi-Variable.woff2",
+  variable: "--font-body",
+  weight: "300 900",
+  style: "normal",
+  display: "swap",
+});

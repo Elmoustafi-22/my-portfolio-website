@@ -1,22 +1,7 @@
-import { Poppins, Inter } from "next/font/google";
+import { cabinetGrotesk, satoshi } from "@/styles/fonts";
 import "./globals.css";
 import { DarkModeProvider } from "@/context/DarkModeContext";
 import { GoogleAnalytics } from "@next/third-parties/google";
-
-const poppins = Poppins({
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
-  subsets: ["latin"],
-  display: 'swap',
-  variable: '--font-poppins'
-})
-
-const inter = Inter({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-inter",
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
-});
-
 
 export const metadata = {
   // ─── Base URL (required so Next.js can resolve relative OG image paths) ───
@@ -26,7 +11,7 @@ export const metadata = {
   // ─── Core tags ────────────────────────────────────────────────────────────
   title: "Mustopha Abdulqadir | Full-Stack Software Engineer",
   description:
-    "Full-Stack Software Engineer skilled in React, Next.js, TypeScript & Node.js. I design and build fast, responsive web apps from scratch — check out my projects and experience.",
+    "Mustopha Abdulqadir — software engineer turning ambitious ideas into thoughtful digital products. Explore selected work, experience, and collaborations.",
 
   // ─── Open Graph (Facebook, LinkedIn, WhatsApp, Slack, iMessage…) ──────────
   // Note: og:image is auto-generated from src/app/opengraph-image.tsx
@@ -36,7 +21,7 @@ export const metadata = {
     siteName: "Mustopha's Portfolio",
     title: "Mustopha Abdulqadir | Full-Stack Software Engineer",
     description:
-      "Full-Stack Software Engineer skilled in React, Next.js, TypeScript & Node.js. I design and build fast, responsive web apps from scratch.",
+      "Mustopha Abdulqadir — software engineer turning ambitious ideas into thoughtful digital products. Explore selected work, experience, and collaborations.",
     locale: "en_US",
   },
 
@@ -46,7 +31,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Mustopha Abdulqadir | Full-Stack Software Engineer",
     description:
-      "Full-Stack Software Engineer skilled in React, Next.js, TypeScript & Node.js. I design and build fast, responsive web apps from scratch.",
+      "Mustopha Abdulqadir — software engineer turning ambitious ideas into thoughtful digital products. Explore selected work, experience, and collaborations.",
     creator: "@dev_mustopha",
   },
 
@@ -61,7 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body
-        className={`${poppins.variable} ${inter.variable}`}
+        className={`${cabinetGrotesk.variable} ${satoshi.variable}`}
       >
         <DarkModeProvider>
           {children}

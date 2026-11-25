@@ -29,9 +29,9 @@ const config = {
         secondaryGlow: "rgba(6, 182, 212, 0.15)", // Cyan glow
       },
       fontFamily: {
-        poppins: ["var(--font-poppins)", "sans-serif"],
-        hanken: ["var(--font-inter)", "sans-serif"],
-        inter: ["var(--font-inter)", "sans-serif"],
+        poppins: ["var(--font-heading)", "sans-serif"],
+        hanken: ["var(--font-body)", "sans-serif"],
+        inter: ["var(--font-body)", "sans-serif"],
       },
       boxShadow: {
         glass: "0 8px 32px 0 rgba(0, 0, 0, 0.08)",

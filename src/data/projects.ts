@@ -2,12 +2,12 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
-    title: "IFIP — Internship & Fellowship Platform",
+    title: "IFIP — Islamic Finance Internship Preparatory & Placement Program",
     image: "/images/ifip.nextif.org.png",
     description:
       "A full-stack monorepo internship and fellowship platform featuring atomic applicant registration, Paystack/Flutterwave payment workflows with cohort capacity locks, an LMS assessment engine with anti-cheat measures, and multi-role dashboards for applicants, partners, and admins.",
     technologies: ["Next.js", "Node.js", "Express", "TypeScript", "MongoDB", "Paystack", "Flutterwave"],
-    github: "", // Private repository
+    github: "https://github.com/Elmoustafi-22/ifip",
     live: "https://ifip.nextif.org",
     role: "Full-Stack Developer (Volunteer)",
     contribution:
@@ -24,7 +24,7 @@ export const projects: Project[] = [
     live: "https://nextif.org",
     role: "Tech Lead (Volunteer)",
     contribution:
-      "Owned end-to-end development of the frontend. Architected a reusable, strongly-typed component library with TypeScript that reduced new feature development time by 35%. Integrated third-party SDKs and REST APIs with secure authentication, input validation, and comprehensive error handling. Conducted code reviews and enforced best practices across the frontend codebase.",
+      "Built the public website and reusable interface components, connecting programme information with application and contact journeys.",
   },
   {
     title: "DoLessons",
@@ -36,19 +36,19 @@ export const projects: Project[] = [
     live: "https://www.dolessons.com/",
     role: "Frontend Developer",
     contribution:
-      "Built and scaled responsive landing pages and dashboard features. Translated complex Figma mockups into modular, pixel-perfect React components. Integrated REST APIs with advanced loading states and optimized performance using React Context.",
+      "Built public pages and authenticated student and tutor dashboard features, translating designs into working interfaces and connecting them to platform APIs.",
   },
   {
     title: "Infaq.ng",
     image: "/images/infaq.png",
     description:
-      "An ethical crowdfunding and fundraising platform enabling communities to start campaigns, browse causes, and donate — helping everyone grow together through ethical giving. ₦2M+ raised.",
+      "An ethical crowdfunding and fundraising platform enabling communities to start campaigns, browse causes, and donate — helping everyone grow together through ethical giving.",
     technologies: ["React", "TypeScript", "Tailwind CSS", "REST APIs", "React Router"],
     github: "", // Private repository
     live: "https://infaq.ng",
     role: "Frontend Developer",
     contribution:
-      "Owned end-to-end development of the frontend. Architected responsive, mobile-first campaign pages, authentication flows, and donation workflows. Translated designs into modular, reusable React components with TypeScript, and integrated REST APIs for campaign management and payment processing.",
+      "Built campaign pages, sign-in flows, and donation interfaces, connecting the frontend to campaign-management and payment APIs.",
   },
   {
     title: "BTWAWI",
@@ -60,15 +60,15 @@ export const projects: Project[] = [
     live: "https://www.btwawi.com/",
     role: "Full-stack Web Developer (Volunteer)",
     contribution:
-      "Collaborated as part of a team to develop responsive frontend layouts using React and Tailwind CSS. Facilitated data flow by integrating frontend workflows with the team's Node.js and Express backend services to manage form submissions and donation processing.",
+      "Worked with the team on event pages, forms, and donation interfaces, connecting frontend journeys to the team's backend services.",
   },
   {
     title: "NextIF Accelerator Platform",
     image: "/images/Accelerator.jpg",
     description:
-      "A comprehensive dual-frontend full-stack platform built entirely from scratch, serving 72+ mentees with task management, progress tracking, event attendance, and submission workflows.",
+      "A comprehensive dual-frontend full-stack platform built entirely from scratch, supporting participants with task management, progress tracking, event attendance, and submission workflows.",
     technologies: ["React", "Vite", "TypeScript", "Node.js", "Express", "MongoDB", "Cloudinary", "Tailwind CSS"],
-    github: "", // Private repository
+    github: "https://github.com/Elmoustafi-22/nextif-accelerator-backend",
     live: "",
     role: "Tech Lead & Full-Stack Developer (Volunteer)",
     contribution:
@@ -84,7 +84,7 @@ export const projects: Project[] = [
     live: "https://www.peermoove.com/",
     role: "Frontend Developer (Team Project)",
     contribution:
-      "Implemented reusable UI components using React and Tailwind CSS, collaborated with the team on page structure",
+      "Implemented reusable interface components and collaborated on page structure for a campus delivery platform.",
   },
   {
     title: "e-Likita",
