@@ -7,6 +7,9 @@
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
   }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading), Arial, sans-serif;
+  }
   section[id] { scroll-margin-top: 6rem; }
   a:focus-visible, button:focus-visible {
     outline: 3px solid #0284c7;
@@ -242,4 +245,3 @@ summary::-webkit-details-marker { display: none; }
   .service-pills { gap: 8px; }
   .service-pills > span { font-size: 12px; padding: 9px 11px; }
 }
-
